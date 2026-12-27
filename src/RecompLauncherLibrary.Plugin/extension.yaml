@@ -1,0 +1,12 @@
+Id: RecompLauncherLibrary_b1479ada-8af1-4c8b-a2e1-c057eb4302a9
+Name: RecompLauncher
+Author: Contessafry
+Version: 1.1.0
+Module: RecompLauncherLibrary.dll
+Type: GameLibrary
+Icon: icon.png
+Links:
+  - Name: RecompLauncher
+    Url: https://recomplauncher.com
+  - Name: Playnite
+    Url: https://playnite.link

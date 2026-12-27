@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Restore
+        run: dotnet restore RecompLauncherLibrary.sln
+
+      - name: Test
+        run: dotnet test RecompLauncherLibrary.sln -c Release --no-restore
+
+      - name: Build plugin
+        run: dotnet build src/RecompLauncherLibrary.Plugin/RecompLauncherLibrary.Plugin.csproj -c Release --no-restore
+
+      - name: Package pext
+        run: |
+          chmod +x scripts/package-pext.sh
+          ./scripts/package-pext.sh
+
+      - name: Upload pext
+        uses: actions/upload-artifact@v4
+        with:
+          name: RecompLauncherLibrary.pext
+          path: artifacts/RecompLauncherLibrary.pext

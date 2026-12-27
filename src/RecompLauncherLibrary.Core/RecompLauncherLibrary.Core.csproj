@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>RecompLauncherLibrary.Core</RootNamespace>
+    <AssemblyName>RecompLauncherLibrary.Core</AssemblyName>
+    <Description>Testable core for the RecompLauncher Playnite library plugin.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+</Project>

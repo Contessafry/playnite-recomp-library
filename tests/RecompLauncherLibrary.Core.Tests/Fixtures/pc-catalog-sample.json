@@ -1,0 +1,24 @@
+{
+  "catalogVersion": 1,
+  "apps": [
+    {
+      "id": "recompia", "name": "Recompia", "game": "Pokemon Pokopia", "repo": "Dittobyte/Recompia",
+      "description": "A cozy life-simulation.", "cover": "https://recompstore.com/media/recompia-cover.jpg",
+      "hero": "https://recompstore.com/media/recompia-hero.jpg", "icon": "https://recompstore.com/media/recompia-icon.png",
+      "logo": "https://recompstore.com/media/recompia-logo.png", "files": { "windows": { "name": "x.zip" } }, "about": null
+    },
+    {
+      "id": "mkw-recomp", "name": "MKW Recomp", "game": "Mario Kart World", "repo": "adriadam10/mkw-recomp",
+      "description": "", "cover": "https://recompstore.com/media/mkw-cover.jpg", "hero": "", "icon": "https://recompstore.com/media/mkw-icon.png", "logo": "",
+      "about": { "name": "Mario Kart World", "genres": ["Racing", "Adventure"], "developer": "Nintendo EPD Production Group No. 9", "publisher": "Nintendo, Gradiente", "released": "2025-06-05", "series": "Mario Kart" }
+    },
+    {
+      "id": "dkb-pc-recomp", "name": "Donkey Kong Bananza PC Recomp", "game": "", "repo": "Lucas-blip-png/dkb-pc-recomp",
+      "description": "", "cover": "", "hero": "", "icon": "", "logo": ""
+    },
+    { "id": "jak-project", "name": "Jak", "game": "Jak and Daxter", "repo": "open-goal/jak-project", "description": "", "cover": "", "hero": "", "icon": "", "logo": "" },
+    { "id": "launcher", "name": "Launcher", "game": "", "repo": "open-goal/jak-project", "description": "", "cover": "", "hero": "", "icon": "", "logo": "" }
+  ],
+  "replaced": { "pokopia-recomp-2": "recompia" },
+  "titles": [ { "id": "x", "pc": ["a"] } ]
+}
