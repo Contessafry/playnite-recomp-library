@@ -1,0 +1,33 @@
+## Build
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+project.lock.json
+project.fragment.lock.json
+
+## IDE
+.vs/
+.idea/
+*.swp
+*~
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Test
+TestResults/
+[Cc]overage/
+*.coverage
+*.coveragexml
+
+## OS
+.DS_Store
+Thumbs.db

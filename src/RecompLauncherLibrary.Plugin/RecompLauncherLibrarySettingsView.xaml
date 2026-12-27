@@ -1,0 +1,54 @@
+<UserControl x:Class="RecompLauncherLibrary.RecompLauncherLibrarySettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="420" d:DesignWidth="640">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="8">
+            <TextBlock Text="RecompLauncher executable"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBlock TextWrapping="Wrap"
+                       Margin="0,0,0,6"
+                       Text="Leave blank to auto-detect %LOCALAPPDATA%\RecompLauncher\recomplauncher.exe." />
+            <DockPanel Margin="0,0,0,12">
+                <Button Content="Browse..."
+                        Width="90"
+                        Margin="8,0,0,0"
+                        DockPanel.Dock="Right"
+                        Click="BrowseLauncher_Click" />
+                <TextBox Text="{Binding Settings.LauncherPath, UpdateSourceTrigger=PropertyChanged}" />
+            </DockPanel>
+
+            <TextBlock Text="library.json"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,4" />
+            <TextBlock TextWrapping="Wrap"
+                       Margin="0,0,0,6"
+                       Text="Leave blank to auto-detect %APPDATA%\com.recomplauncher.app\library.json." />
+            <DockPanel Margin="0,0,0,16">
+                <Button Content="Browse..."
+                        Width="90"
+                        Margin="8,0,0,0"
+                        DockPanel.Dock="Right"
+                        Click="BrowseLibrary_Click" />
+                <TextBox Text="{Binding Settings.LibraryJsonPath, UpdateSourceTrigger=PropertyChanged}" />
+            </DockPanel>
+
+            <CheckBox Content="Import only ready/built games (prepare.done)"
+                      IsChecked="{Binding Settings.ImportOnlyBuiltGames}"
+                      Margin="0,0,0,8" />
+            <CheckBox Content="Sync playtime and last activity from RecompLauncher"
+                      IsChecked="{Binding Settings.SyncPlaytime}"
+                      Margin="0,0,0,8" />
+            <CheckBox Content="Use clean official names for metadata matching"
+                      IsChecked="{Binding Settings.UseCleanNames}"
+                      Margin="0,0,0,8" />
+            <TextBlock TextWrapping="Wrap"
+                       Opacity="0.8"
+                       Text="Clean names strip PC Recomp / Recomp suffixes so metadata providers can match the original title." />
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
